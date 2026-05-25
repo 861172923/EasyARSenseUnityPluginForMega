@@ -1,0 +1,38 @@
+{
+  "name": "com.easyar.mega",
+  "displayName": "EasyAR Mega Studio",
+  "version": "2.12.5+4903.88c5ea80f",
+  "unity": "2021.3",
+  "description": "EasyAR Mega Studio. \r\nThis package is for enterprise users only. Please contact us for details. \r\nIf you received this package in error, notify the sender and delete this package and the original transmission without using in any manner. Any disclosure, copying, distribution, or taking of any action based on this package is strictly prohibited.",
+  "keywords": [
+    "easyar",
+    "mega",
+    "augmented",
+    "reality",
+    "sdk",
+    "ar",
+    "cloud",
+    "spatial",
+    "map",
+    "annotation",
+    "xr"
+  ],
+  "author": {
+    "name": "VisionStar Information Technology (Shanghai) Co., Ltd.",
+    "email": "support@easyar.com",
+    "url": "https://www.easyar.com"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.cloud.draco": "5.1.8",
+    "com.unity.cloud.ktx": "3.4.5",
+    "com.unity.cloud.gltfast": "6.8.0"
+  },
+  "samples": [
+    {
+      "displayName": "MegaAnnotationExtension",
+      "description": "",
+      "path": "Samples~/MegaAnnotationExtension"
+    }
+  ]
+}

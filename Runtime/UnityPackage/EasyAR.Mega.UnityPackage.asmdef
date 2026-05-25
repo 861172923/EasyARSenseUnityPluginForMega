@@ -1,0 +1,45 @@
+{
+	"name": "EasyAR.Mega.UnityPackage",
+	"references": [
+		"Ktx",
+		"glTFast",
+		"glTFast.Export",
+		"EasyAR.Sense",
+		"EasyAR.Sense.Ext.Rokid"
+	],
+	"includePlatforms": [],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": true,
+	"defineConstraints": [],
+	"versionDefines": [
+		{
+			"name": "com.easyar.sense",
+			"expression": "[4001.0.0]",
+			"define": "EASYAR_ENABLE_SENSE"
+		},
+		{
+			"name": "com.easyar.sense",
+			"expression": "",
+			"define": "EASYAR_HAVE_SENSE"
+		},
+		{
+			"name": "com.easyar.sense.ext.rokid",
+			"expression": "",
+			"define": "EASYAR_HAVE_ROKID"
+		},
+		{
+			"name": "com.unity.cloud.ktx",
+			"expression": "",
+			"define": "EASYAR_ENABLE_KTX"
+		},
+		{
+			"name": "com.unity.cloud.gltfast",
+			"expression": "",
+			"define": "EASYAR_ENABLE_GLTFAST"
+		}
+	],
+	"noEngineReferences": false
+}

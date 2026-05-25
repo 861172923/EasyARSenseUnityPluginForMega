@@ -1,0 +1,446 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EasyAR.Mega.Ema</name>
+    </assembly>
+    <members>
+        <member name="T:EasyAR.Mega.Ema.IEma">
+            <summary>
+            <para xml:lang="en">Ema interface for all Ema versions supported.</para>
+            <para xml:lang="zh">所有支持的Ema版本的数据接口。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Ema.IEma.Version">
+            <summary>
+            <para xml:lang="en">Data version.</para>
+            <para xml:lang="zh">数据版本。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.IEma.GetAnnotations">
+            <summary>
+            <para xml:lang="en">Get all annotations.</para>
+            <para xml:lang="zh">获取所有标注数据。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.IAnnotation">
+            <summary>
+            <para xml:lang="en">Annotation interface for all Ema versions supported.</para>
+            <para xml:lang="zh">所有支持的Ema版本的Annotation数据接口。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.IAnnotation.GetID">
+            <summary>
+            <para xml:lang="en">Get ID.</para>
+            <para xml:lang="zh">获取ID。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.IAnnotationExtension">
+            <summary>
+            <para xml:lang="en">Annotation extension interface, supported from ema 0.5.0.</para>
+            <para xml:lang="zh">标注扩展接口，从ema 0.5.0开始支持。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.IAnnotationExtension.Export">
+            <summary>
+            <para xml:lang="en">Export extension data in the form of jsonable object which is acceptable by EasyAR.Mega.TinyJSON (a TinyJSON fork).</para>
+            <para xml:lang="zh">导出可json化的数据，使用EasyAR.Mega.TinyJSON（a TinyJSON fork）可接收的数据格式。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.IAnnotationExtension.Import(System.Object)">
+            <summary>
+            <para xml:lang="en">Import extension data in the form of jsonable object which is acceptable by EasyAR.Mega.TinyJSON (a TinyJSON fork).</para>
+            <para xml:lang="zh">导入可json化的数据，使用EasyAR.Mega.TinyJSON（a TinyJSON fork）可接收的数据格式。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.Transform">
+            <summary>
+            <para xml:lang="en">Transform.</para>
+            <para xml:lang="zh">Transform。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Transform.position">
+            <summary>
+            <para xml:lang="en">position</para>
+            <para xml:lang="zh">position</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Transform.rotation">
+            <summary>
+            <para xml:lang="en">rotation</para>
+            <para xml:lang="zh">rotation</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Transform.scale">
+            <summary>
+            <para xml:lang="en">scale</para>
+            <para xml:lang="zh">scale</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.Vector3F">
+            <summary>
+            <para xml:lang="en">float vector of length 3.</para>
+            <para xml:lang="zh">长度为3的float向量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector3F.x">
+            <summary>
+            <para xml:lang="en">X component of the vector.</para>
+            <para xml:lang="zh">向量的x分量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector3F.y">
+            <summary>
+            <para xml:lang="en">Y component of the vector.</para>
+            <para xml:lang="zh">向量的y分量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector3F.z">
+            <summary>
+            <para xml:lang="en">Z component of the vector.</para>
+            <para xml:lang="zh">向量的z分量。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.Vector4F">
+            <summary>
+            <para xml:lang="en">float vector of length 4.</para>
+            <para xml:lang="zh">长度为4的float向量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector4F.x">
+            <summary>
+            <para xml:lang="en">X component of the vector.</para>
+            <para xml:lang="zh">向量的x分量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector4F.y">
+            <summary>
+            <para xml:lang="en">Y component of the vector.</para>
+            <para xml:lang="zh">向量的y分量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector4F.z">
+            <summary>
+            <para xml:lang="en">Z component of the vector.</para>
+            <para xml:lang="zh">向量的z分量。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.Vector4F.w">
+            <summary>
+            <para xml:lang="en">W component of the vector.</para>
+            <para xml:lang="zh">向量的w分量。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.EmaDecoder">
+            <summary>
+            <para xml:lang="en">Ema decoder. Version 0.5, 0.4 (obsolete), 0.3 (obsolete) are supported.</para>
+            <para xml:lang="zh">Ema解码器。支持版本0.5，0.4（已废弃），0.3（已废弃）。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.EmaDecoder.Decode(System.Byte[])">
+            <summary>
+            <para xml:lang="en">Decode ema bytes.</para>
+            <para xml:lang="zh">解码ema字节。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.EmaDecoder.Decode(System.String)">
+            <summary>
+            <para xml:lang="en">Decode ema string.</para>
+            <para xml:lang="zh">解码ema字符串。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.EmaEncoder">
+            <summary>
+            <para xml:lang="en">Ema encoder. Version 0.5, 0.4 (obsolete) are supported.</para>
+            <para xml:lang="zh">Ema编码器。支持版本0.5，0.4（已废弃）。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.EmaEncoder.Create(System.Int32,System.Int32)">
+            <summary>
+            <para xml:lang="en">Create ema of input version.</para>
+            <para xml:lang="zh">创建对应版本的ema。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.EmaEncoder.Encode(EasyAR.Mega.Ema.IEma)">
+            <summary>
+            <para xml:lang="en">Encode ema data.</para>
+            <para xml:lang="zh">编码ema。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Ema">
+            <summary>
+            <para xml:lang="en">Ema data of version 0.5.</para>
+            <para xml:lang="zh">Ema 0.5 版本的数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Ema.generatedBy">
+            <summary>
+            <para xml:lang="en">Information about the author.</para>
+            <para xml:lang="zh">数据作者信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Ema.extensions">
+            <summary>
+            <para xml:lang="en">Information about the extensions.</para>
+            <para xml:lang="zh">数据扩展信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Ema.blocks">
+            <summary>
+            <para xml:lang="en">Information about the Mega blocks.</para>
+            <para xml:lang="zh">Mega block信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Ema.annotations">
+            <summary>
+            <para xml:lang="en">Annotation data.</para>
+            <para xml:lang="zh">标注数据。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Block">
+            <summary>
+            <para xml:lang="en">Information about the Mega blocks.</para>
+            <para xml:lang="zh">Mega block信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Block.id">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Block.timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when the block is modified.</para>
+            <para xml:lang="zh">Block的最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Block.location">
+            <summary>
+            <para xml:lang="en">GPS infomation.</para>
+            <para xml:lang="zh">GPS信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Block.transform">
+            <summary>
+            <para xml:lang="en">Transform.</para>
+            <para xml:lang="zh">Transform。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Block.keepTransform">
+            <summary>
+            <para xml:lang="en">Keep transform in the record.</para>
+            <para xml:lang="zh">保持记录的Transform。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Annotation">
+            <summary>
+            <para xml:lang="en">Annotation data.</para>
+            <para xml:lang="zh">标注数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Annotation.id">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Annotation.timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when the annotation is modified.</para>
+            <para xml:lang="zh">标注的最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Annotation.featureType">
+            <summary>
+            <para xml:lang="en">Feature type.</para>
+            <para xml:lang="zh">特性类型。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Ema.v0_5.Annotation.Name">
+            <summary>
+            <para xml:lang="en">Name.</para>
+            <para xml:lang="zh">名字。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.v0_5.Annotation.GetProperty``1(System.String)">
+            <summary>
+            <para xml:lang="en">Get property.</para>
+            <para xml:lang="zh">获取属性数据。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.v0_5.Annotation.GetPropertyString(System.String)">
+            <summary>
+            <para xml:lang="en">Get property string.</para>
+            <para xml:lang="zh">获取属性字符串。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.v0_5.Annotation.SetProperty``1(System.String,EasyAR.Mega.Optional{``0})">
+            <summary>
+            <para xml:lang="en">Set property.</para>
+            <para xml:lang="zh">设置属性数据。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Node">
+            <summary>
+            <para xml:lang="en">Node annotation.</para>
+            <para xml:lang="zh">节点类型的标注数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.geometry">
+            <summary>
+            <para xml:lang="en">Geometry type.</para>
+            <para xml:lang="zh">几何类型。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.parent">
+            <summary>
+            <para xml:lang="en">Parent.</para>
+            <para xml:lang="zh">父节点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.transform">
+            <summary>
+            <para xml:lang="en">Transform.</para>
+            <para xml:lang="zh">Transform。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Node.IParent">
+            <summary>
+            <para xml:lang="en">Parent interface.</para>
+            <para xml:lang="zh">父节点接口。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Node.BlockParent">
+            <summary>
+            <para xml:lang="en">Parent of block type.</para>
+            <para xml:lang="zh">Block类型的父节点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.BlockParent.id">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.BlockParent.timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when the block is modified.</para>
+            <para xml:lang="zh">Block的最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Node.WorldParent">
+            <summary>
+            <para xml:lang="en">Parent of world type.</para>
+            <para xml:lang="zh">World类型的父节点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Node.WorldParent.location">
+            <summary>
+            <para xml:lang="en">GPS infomation.</para>
+            <para xml:lang="zh">GPS信息。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.Relationship">
+            <summary>
+            <para xml:lang="en">Relationship annotation.</para>
+            <para xml:lang="zh">关系类型的标注数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.Relationship.members">
+            <summary>
+            <para xml:lang="en">Relationship members.</para>
+            <para xml:lang="zh">关系成员。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Ema.v0_5.Relationship.IsDirected">
+            <summary>
+            <para xml:lang="en">Is members directed.</para>
+            <para xml:lang="zh">关系成员数据是否是有向的。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Ema.v0_5.Relationship.Category">
+            <summary>
+            <para xml:lang="en">Category.</para>
+            <para xml:lang="zh">分类。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute">
+            <summary>
+            <para xml:lang="en">Annotation extension attribute.</para>
+            <para xml:lang="zh">标注扩展属性。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.Provider">
+            <summary>
+            <para xml:lang="en">Extension provider.</para>
+            <para xml:lang="zh">扩展供应商。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.Name">
+            <summary>
+            <para xml:lang="en">Extension name.</para>
+            <para xml:lang="zh">扩展名。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.Version">
+            <summary>
+            <para xml:lang="en">Extension version.</para>
+            <para xml:lang="zh">扩展版本。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.MinCompatibleVersion">
+            <summary>
+            <para xml:lang="en">Minimal compatible extension data version.</para>
+            <para xml:lang="zh">兼容的最低扩展数据版本。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.DataType">
+            <summary>
+            <para xml:lang="en">Data type of extension data which is stored in ema.</para>
+            <para xml:lang="zh">扩展数据（存入ema的数据）的数据类型。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.v0_5.AnnotationExtensionAttribute.#ctor(System.Type,System.String,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            <para xml:lang="en">Create annotation extension attribute.</para>
+            <para xml:lang="zh">创建标注扩展属性。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Ema.Unity.TransformExt">
+            <summary>
+            <para xml:lang="en">Converter between ema transform and Unity local transform.</para>
+            <para xml:lang="zh">ema transform与Unity local transform的转换器。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.Unity.TransformExt.ToUnity(EasyAR.Mega.Ema.Transform)">
+            <summary>
+            <para xml:lang="en">Convert ema transform to Unity coordinate.</para>
+            <para xml:lang="zh">转换ema transform 到Unity 坐标系。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.Unity.TransformExt.ToEma(EasyAR.Mega.Scene.LocalTransform)">
+            <summary>
+            <para xml:lang="en">Convert Unity coordinate transform to ema coordinate (OpenGL coordinate).</para>
+            <para xml:lang="zh">转换Unity坐标系transform 到ema坐标系（OpenGL坐标系）。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.Unity.TransformExt.ToLocal(EasyAR.Mega.Scene.LocalTransform,UnityEngine.Transform)">
+            <summary>
+            <para xml:lang="en">Convert <see cref="T:EasyAR.Mega.Scene.LocalTransform"/> to Unity local transform.</para>
+            <para xml:lang="zh">转换<see cref="T:EasyAR.Mega.Scene.LocalTransform"/> 到Unity local transform。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.Unity.TransformExt.ToLocal(EasyAR.Mega.Ema.Transform,UnityEngine.Transform)">
+            <summary>
+            <para xml:lang="en">Convert ema transform to Unity local transform.</para>
+            <para xml:lang="zh">转换ema transform 到Unity local transform。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Ema.Unity.TransformExt.LocalToEma(UnityEngine.Transform)">
+            <summary>
+            <para xml:lang="en">Convert Unity local transform to ema transform.</para>
+            <para xml:lang="zh">转换Unity local transform到ema transform。</para>
+            </summary>
+        </member>
+    </members>
+</doc>

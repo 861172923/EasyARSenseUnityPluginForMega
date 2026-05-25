@@ -1,0 +1,484 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EasyAR.Mega.Scene</name>
+    </assembly>
+    <members>
+        <member name="T:EasyAR.Mega.Scene.AnnotationGroup">
+            <summary>
+            <para xml:lang="en"><see cref="T:UnityEngine.MonoBehaviour"/> which controls annotation group in the scene.</para>
+            <para xml:lang="zh">在场景中控制标注数据组的<see cref="T:UnityEngine.MonoBehaviour"/>。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationGroup.Info">
+            <summary>
+            <para xml:lang="en">Annotation group infomation.</para>
+            <para xml:lang="zh">标注组信息。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.AnnotationGroup.AnnotationGroupInfo">
+            <summary>
+            <para xml:lang="en">Annotation group infomation.</para>
+            <para xml:lang="zh">标注组信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationGroup.AnnotationGroupInfo.ID">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationGroup.AnnotationGroupInfo.Timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when modified.</para>
+            <para xml:lang="zh">最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationGroup.AnnotationGroupInfo.FeatureType">
+            <summary>
+            <para xml:lang="en">Feature type.</para>
+            <para xml:lang="zh">特性类型。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.AnnotationNode">
+            <summary>
+            <para xml:lang="en"><see cref="T:UnityEngine.MonoBehaviour"/> which controls annotation in the scene.</para>
+            <para xml:lang="zh">在场景中控制标注数据的<see cref="T:UnityEngine.MonoBehaviour"/>。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationNode.Info">
+            <summary>
+            <para xml:lang="en">Annotation infomation.</para>
+            <para xml:lang="zh">标注信息。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.AnnotationNode.GeometryType">
+            <summary>
+            <para xml:lang="en">Geometry type.</para>
+            <para xml:lang="zh">几何类型。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.AnnotationNode.Setup(UnityEngine.GameObject,EasyAR.Mega.Scene.BlockController,EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo,EasyAR.Mega.Scene.LocalTransform)">
+            <summary>
+            <para xml:lang="en">Setup <see cref="T:EasyAR.Mega.Scene.AnnotationNode"/> by a GameObject. The GameObject will be put under <see cref="T:EasyAR.Mega.Scene.BlockController"/> with input transform.</para>
+            <para xml:lang="zh">使用一个GameObject来设置<see cref="T:EasyAR.Mega.Scene.AnnotationNode"/>。GameObject会根据输入的transform被放置在<see cref="T:EasyAR.Mega.Scene.BlockController"/>下。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.AnnotationNode.Setup(UnityEngine.GameObject,EasyAR.Mega.Scene.BlockRootController,EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo,EasyAR.Mega.Scene.LocalTransform,EasyAR.Mega.Scene.Location)">
+            <summary>
+            <para xml:lang="en">Setup <see cref="T:EasyAR.Mega.Scene.AnnotationNode"/> by a GameObject. The GameObject will be put under <see cref="T:EasyAR.Mega.Scene.BlockRootController"/> with input transform and location. <see cref="P:EasyAR.Mega.Scene.BlockRootController.Location"/> must have value.</para>
+            <para xml:lang="zh">使用一个GameObject来设置<see cref="T:EasyAR.Mega.Scene.AnnotationNode"/>。GameObject会根据输入的transform和location被放置在<see cref="T:EasyAR.Mega.Scene.BlockRootController"/>下。<see cref="P:EasyAR.Mega.Scene.BlockRootController.Location"/>必须要有值。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo">
+            <summary>
+            <para xml:lang="en">Annotation infomation.</para>
+            <para xml:lang="zh">标注信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo.ID">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo.Timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when modified.</para>
+            <para xml:lang="zh">最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo.Geometry">
+            <summary>
+            <para xml:lang="en">Geometry type.</para>
+            <para xml:lang="zh">几何类型。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.AnnotationNode.AnnotationNodeInfo.FeatureType">
+            <summary>
+            <para xml:lang="en">Feature type.</para>
+            <para xml:lang="zh">特性类型。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.NavPointGraph">
+            <summary>
+            <para xml:lang="en"><see cref="T:UnityEngine.MonoBehaviour"/> which controls navigation point graph in the scene.</para>
+            <para xml:lang="zh">在场景中控制标导航点图的<see cref="T:UnityEngine.MonoBehaviour"/>。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraph.Info">
+            <summary>
+            <para xml:lang="en">Navigation point graph infomation.</para>
+            <para xml:lang="zh">导航点图信息。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.NavPointGraph.NavPointGraphInfo">
+            <summary>
+            <para xml:lang="en">Navigation point graph infomation.</para>
+            <para xml:lang="zh">导航点图信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraph.NavPointGraphInfo.ID">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraph.NavPointGraphInfo.Timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when modified.</para>
+            <para xml:lang="zh">最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.NavPointGraphRoute.NavPointGraphRouteInfo">
+            <summary>
+            <para xml:lang="en">Navigation point graph route infomation.</para>
+            <para xml:lang="zh">导航点图路径信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraphRoute.NavPointGraphRouteInfo.ID">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraphRoute.NavPointGraphRouteInfo.Node1">
+            <summary>
+            <para xml:lang="en">Node 1, start point if is directed.</para>
+            <para xml:lang="zh">节点1，有向时为起点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraphRoute.NavPointGraphRouteInfo.Node2">
+            <summary>
+            <para xml:lang="en">Node 2, end point if is directed.</para>
+            <para xml:lang="zh">节点2，有向时为终点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.NavPointGraphRoute.NavPointGraphRouteInfo.IsDirected">
+            <summary>
+            <para xml:lang="en">If the route is directed.</para>
+            <para xml:lang="zh">路径是否有向。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockActiveController">
+            <summary>
+            <para xml:lang="en"><see cref="T:UnityEngine.MonoBehaviour"/> which manages block <see cref="P:UnityEngine.GameObject.activeSelf"/>.</para>
+            <para xml:lang="zh">管理block <see cref="P:UnityEngine.GameObject.activeSelf"/>的 <see cref="T:UnityEngine.MonoBehaviour"/> 。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockActiveController.Strategy">
+            <summary>
+            <para xml:lang="en">Strategy to control the <see cref="P:UnityEngine.GameObject.activeSelf"/>.</para>
+            <para xml:lang="zh"><see cref="P:UnityEngine.GameObject.activeSelf"/>的控制策略。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockActiveController.Strategy.HideBeforeFirstFound">
+            <summary>
+            <para xml:lang="en">False before the fist Found event, then true.</para>
+            <para xml:lang="zh">在第一次Found事件之前Active为false，之后为true。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockActiveController.Strategy.HideWhenNotTracking">
+            <summary>
+            <para xml:lang="en">Active is true when the block is tracked, false when not tracked.</para>
+            <para xml:lang="zh">当没有被跟踪时Active为false，当被跟踪识别时Active为true。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockActiveController.Strategy.None">
+            <summary>
+            <para xml:lang="en">Do not control <see cref="P:UnityEngine.GameObject.activeSelf"/>.</para>
+            <para xml:lang="zh">不控制<see cref="P:UnityEngine.GameObject.activeSelf"/>。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockController">
+            <summary>
+            <para xml:lang="en"><see cref="T:UnityEngine.MonoBehaviour"/> which controls Mega block in the scene.</para>
+            <para xml:lang="zh">在场景中控制Mega block的<see cref="T:UnityEngine.MonoBehaviour"/>。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockController.Info">
+            <summary>
+            <para xml:lang="en">Block infomation.</para>
+            <para xml:lang="zh">Block的信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockController.ActiveControl">
+            <summary>
+            <para xml:lang="en">Strategy to control the <see cref="P:UnityEngine.GameObject.activeSelf"/>.</para>
+            <para xml:lang="zh"><see cref="P:UnityEngine.GameObject.activeSelf"/>的控制策略。</para>
+            </summary>
+        </member>
+        <member name="E:EasyAR.Mega.Scene.BlockController.BlockFound">
+            <summary>
+            <para xml:lang="en">Block found event.</para>
+            <para xml:lang="zh">Block找到的事件。</para>
+            </summary>
+        </member>
+        <member name="E:EasyAR.Mega.Scene.BlockController.BlockLost">
+            <summary>
+            <para xml:lang="en">Block lost event.</para>
+            <para xml:lang="zh">Block丢失的事件。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockController.BlockInfo">
+            <summary>
+            <para xml:lang="en">Block infomation.</para>
+            <para xml:lang="zh">Block的信息。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockController.BlockInfo.ID">
+            <summary>
+            <para xml:lang="en">ID.</para>
+            <para xml:lang="zh">ID。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockController.BlockInfo.Name">
+            <summary>
+            <para xml:lang="en">Name.</para>
+            <para xml:lang="zh">名字。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockController.BlockInfo.Timestamp">
+            <summary>
+            <para xml:lang="en">Timestamp when the block is modified.</para>
+            <para xml:lang="zh">Block的最后修改时间。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockHolder">
+            <summary>
+            <para xml:lang="en">The block holder which holds and manages blocks in the scene.</para>
+            <para xml:lang="en">Usually <see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/> should be set from editor or runtime through scripts, which is usually gengerated by Mega Studio in edit mode. When an unknown block is localized, <see cref="T:EasyAR.Mega.Scene.BlockHolder"/> will generate a new <see cref="T:EasyAR.Mega.Scene.BlockController"/> and put it under <see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/> automatically. The <see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/> will be generated in the same time if it is not available.</para>
+            <para xml:lang="zh">持有Block的组件，在场景中持有并管理Block。</para>
+            <para xml:lang="zh">一般需要在编辑器中或运行时的脚本中设置<see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/>，它通常由Mega Studio在编辑模式下生成。如果运行时定位到了一个未知的block，<see cref="T:EasyAR.Mega.Scene.BlockHolder"/>会自动生成一个<see cref="T:EasyAR.Mega.Scene.BlockController"/>并添加到<see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/>下面，这时如果<see cref="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot"/>不存在它会自动创建。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.MultiBlock">
+            <summary>
+            <para xml:lang="en">Strategy when multiple blocks are localized. Set before <see cref="T:UnityEngine.MonoBehaviour"/>.Start.</para>
+            <para xml:lang="zh">定位到多个Block时的策略。需要在<see cref="T:UnityEngine.MonoBehaviour"/>.Start前设置。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.BlockRootSource">
+            <summary>
+            <para xml:lang="en">Source of block root.</para>
+            <para xml:lang="zh">Block root的来源。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockHolder.MultiBlockStrategy">
+            <summary>
+            <para xml:lang="en">Strategy when multiple blocks are localized.</para>
+            <para xml:lang="zh">定位到多个Block时的策略。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.MultiBlockStrategy.Disable">
+            <summary>
+            <para xml:lang="en">Multiple blocks are not allowed. When multiple blocks is detected in runtime, fatal error will be thrown.</para>
+            <para xml:lang="zh">不允许多个block。运行中检测到多个blocks时，会抛出致命错误。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.MultiBlockStrategy.PlayMode">
+            <summary>
+            <para xml:lang="en">Relative transform between blocks will be calculated at runtime, value which (usually) set by Mega Studio in edit mode will be kept until both blocks are localized.</para>
+            <para xml:lang="zh">block间的相对变换会在运行时计算，（通常）由Mega Studio在编辑模式下设置的数值将会保持到相关的两个block都被定位到为止。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.MultiBlockStrategy.EditMode">
+            <summary>
+            <para xml:lang="en">Relative transform between blocks will not change at runtime, and will keep the value which is (usually) set by Mega Studio in edit mode.</para>
+            <para xml:lang="zh">block间的相对变换在运行时不会发生变化，会保持（通常）由Mega Studio在编辑模式下设置的数值不变。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockHolder.BlockRootSourceType">
+            <summary>
+            <para xml:lang="en">Source of block root.</para>
+            <para xml:lang="zh">Block root的来源。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.BlockRootSourceType.External">
+            <summary>
+            <para xml:lang="en">External, like Mega Studio generated or pre-assembled nodes.</para>
+            <para xml:lang="zh">外部，比如Mega Studio生成的节点或事先组装好的节点。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.BlockRootSourceType.Internal">
+            <summary>
+            <para xml:lang="en">Internal, created by <see cref="T:EasyAR.Mega.Scene.BlockHolder"/> when necessary.</para>
+            <para xml:lang="zh">内部，需要时由<see cref="T:EasyAR.Mega.Scene.BlockHolder"/>自身创建。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockHolder.BlockRootSourceType.Mixed">
+            <summary>
+            <para xml:lang="en">Mixed of external and internal.</para>
+            <para xml:lang="zh">混合，可以来自外部或内部。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockHolder.BlockRoot">
+            <summary>
+            <para xml:lang="en">The parent object of all Mega blocks. It is usually generated by the Mega tools. If it is not set, a new root will be generated automatically when the first block is being held.</para>
+            <para xml:lang="zh">所有Mega block的父节点。它通常由Mega工具生成。如未设置，一个新的root节点会在第一个block被持有的时候自动生成。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockHolder.Blocks">
+            <summary>
+            <para xml:lang="en">All Mega blocks being held.</para>
+            <para xml:lang="zh">所有被持有的Mega block。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.BlockHolder.Hold(EasyAR.Mega.Scene.BlockController.BlockInfo,EasyAR.Mega.Scene.Location)">
+            <summary>
+            <para xml:lang="en">Hold a block. Block local transform will be calculated according to location.</para>
+            <para xml:lang="zh">持有一个block。Block local transform 由location计算得到。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.BlockHolder.Hold(EasyAR.Mega.Scene.BlockController.BlockInfo,EasyAR.Mega.Scene.LocalTransform)">
+            <summary>
+            <para xml:lang="en">Hold a block. Block local transform will be set according to input parameters.</para>
+            <para xml:lang="zh">持有一个block。Block local transform 由输入参数设置。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.BlockHolder.GetBlock(System.String)">
+            <summary>
+            <para xml:lang="en">Get block.</para>
+            <para xml:lang="zh">获取block。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.BlockRootController">
+            <summary>
+            <para xml:lang="en">Parent object of all blocks in the scene. It is usually gengerated by Mega Studio in edit mode.</para>
+            <para xml:lang="zh">在场景中所有Block的父节点。它通常由Mega Studio在编辑模式下生成。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.BlockRootController.ActiveControl">
+            <summary>
+            <para xml:lang="en">Strategy to control the <see cref="P:UnityEngine.GameObject.activeSelf"/>.</para>
+            <para xml:lang="zh"><see cref="P:UnityEngine.GameObject.activeSelf"/>的控制策略。</para>
+            </summary>
+        </member>
+        <member name="E:EasyAR.Mega.Scene.BlockRootController.BlockFound">
+            <summary>
+            <para xml:lang="en">New block found event.</para>
+            <para xml:lang="zh">找到一个Block的事件。</para>
+            </summary>
+        </member>
+        <member name="E:EasyAR.Mega.Scene.BlockRootController.BlockLost">
+            <summary>
+            <para xml:lang="en">Block lost event.</para>
+            <para xml:lang="zh">一个Block丢失的事件。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.Location">
+            <summary>
+            <para xml:lang="en">GPS infomation. It will only be available if 1) in edit mode, one of its blocks is imported using Mega Studio and the block eme has GPS infomation; or 2) in play mode, a block is held using <see cref="M:EasyAR.Mega.Scene.BlockHolder.Hold(EasyAR.Mega.Scene.BlockController.BlockInfo,EasyAR.Mega.Scene.Location)"/>.</para>
+            <para xml:lang="zh">GPS信息。它只在如下两种情况下有值：1）在编辑时，它下面其中一个block由Mega Studio导入且block eme有GPS信息；2）在运行时，使用<see cref="M:EasyAR.Mega.Scene.BlockHolder.Hold(EasyAR.Mega.Scene.BlockController.BlockInfo,EasyAR.Mega.Scene.Location)"/>持有了一个block。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.StudioTool">
+            <summary>
+            <para xml:lang="en">Studio tool which is currently control blocks. Only used in editor mode to indicate which studio tool.</para>
+            <para xml:lang="zh">当前控制block的Studio工具，仅用来在编辑模式下指示工具。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.Blocks">
+            <summary>
+            <para xml:lang="en">All <see cref="T:EasyAR.Mega.Scene.BlockController"/> under root.</para>
+            <para xml:lang="zh">根节点下的所有<see cref="T:EasyAR.Mega.Scene.BlockController"/>。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.AnnotationNodes">
+            <summary>
+            <para xml:lang="en">All <see cref="T:EasyAR.Mega.Scene.AnnotationNode"/> under root.</para>
+            <para xml:lang="zh">根节点下的所有<see cref="T:EasyAR.Mega.Scene.AnnotationNode"/>。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.AnnotationGroups">
+            <summary>
+            <para xml:lang="en">All <see cref="T:EasyAR.Mega.Scene.AnnotationGroup"/> under root.</para>
+            <para xml:lang="zh">根节点下的所有<see cref="T:EasyAR.Mega.Scene.AnnotationGroup"/>。</para>
+            </summary>
+        </member>
+        <member name="P:EasyAR.Mega.Scene.BlockRootController.NavPointGraphs">
+            <summary>
+            <para xml:lang="en">All valid <see cref="T:EasyAR.Mega.Scene.NavPointGraph"/> under root.</para>
+            <para xml:lang="zh">根节点下的所有有效<see cref="T:EasyAR.Mega.Scene.NavPointGraph"/>。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.Location">
+            <summary>
+            <para xml:lang="en">GPS data.</para>
+            <para xml:lang="zh">GPS数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.Location.latitude">
+            <summary>
+            <para xml:lang="en">latitude.</para>
+            <para xml:lang="zh">纬度。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.Location.longitude">
+            <summary>
+            <para xml:lang="en">longitude.</para>
+            <para xml:lang="zh">经度。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.Location.altitude">
+            <summary>
+            <para xml:lang="en">altitude.</para>
+            <para xml:lang="zh">海拔高度。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.LocationConverter">
+            <summary>
+            <para xml:lang="en">Converter between GPS data and Unity transform. Only usable when coordinate is aligned with Mega block.</para>
+            <para xml:lang="zh">GPS数据与Unity变换的转换器。只能在坐标系与Mega Block对齐时使用。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.LocationConverter.Position(EasyAR.Mega.Scene.Location,EasyAR.Mega.Scene.Location)">
+            <summary>
+            <para xml:lang="en">Solve relative displacement.</para>
+            <para xml:lang="zh">求相对位移。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.LocationConverter.Translate(EasyAR.Mega.Scene.Location,UnityEngine.Vector3,UnityEngine.Vector3)">
+            <summary>
+            <para xml:lang="en">Solve GPS of current point from a known point with GPS.</para>
+            <para xml:lang="zh">根据已知点的GPS求当前点的GPS。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.LocationConverter.LocationToPosition(UnityEngine.Transform,System.Nullable{EasyAR.Mega.Scene.Location},UnityEngine.Transform,System.Nullable{EasyAR.Mega.Scene.Location})">
+            <summary>
+            <para xml:lang="en">Adjust position using GPS value and another known point.</para>
+            <para xml:lang="zh">通过GPS数值及已知点调整当前点位移。</para>
+            </summary>
+        </member>
+        <member name="M:EasyAR.Mega.Scene.LocationConverter.PositionToLocation(UnityEngine.Transform,UnityEngine.Transform,System.Nullable{EasyAR.Mega.Scene.Location})">
+            <summary>
+            <para xml:lang="en">Get current point GPS from a knwon point.</para>
+            <para xml:lang="zh">根据已知点获取当前点GPS。</para>
+            </summary>
+        </member>
+        <member name="T:EasyAR.Mega.Scene.LocalTransform">
+            <summary>
+            <para xml:lang="en">Local transform data.</para>
+            <para xml:lang="zh">Local transform 数据。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.LocalTransform.position">
+            <summary>
+            <para xml:lang="en">position.</para>
+            <para xml:lang="zh">position。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.LocalTransform.rotation">
+            <summary>
+            <para xml:lang="en">rotation.</para>
+            <para xml:lang="zh">rotation。</para>
+            </summary>
+        </member>
+        <member name="F:EasyAR.Mega.Scene.LocalTransform.scale">
+            <summary>
+            <para xml:lang="en">scale.</para>
+            <para xml:lang="zh">scale。</para>
+            </summary>
+        </member>
+    </members>
+</doc>
